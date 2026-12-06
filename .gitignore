@@ -1,0 +1,34 @@
+# Private keys and certificates
+*.pem
+*.key
+sm4_id_rsa
+
+# Device-specific config dumps
+firmware/overlay.tar.gz
+firmware/overlay_extracted/
+firmware/persistent_p64.img
+
+# MITM/ACS session captures (contain device identifiers)
+firmware/mitm-*.xml
+firmware/tr069-capture-*.xml
+firmware/fw-session-*.xml
+firmware/reroot-*.xml
+firmware/fw-mitm.log
+firmware/reroot-acs.log
+firmware/live-dump/
+firmware/rootfs-extracted/
+
+# Captured firmware (too large for git)
+firmware/*.gsdf
+firmware/*.enc.sec.sig.bin
+
+# Node
+node_modules/
+
+# Logs and state
+*.log
+xsession_state.json
+
+# OS
+.DS_Store
+Thumbs.db
