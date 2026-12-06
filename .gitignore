@@ -1,9 +1,4 @@
-# Private keys and certificates
-*.pem
-*.key
-sm4_id_rsa
-
-# Device-specific config dumps
+# Device-specific config dumps (contain serial, MAC, WiFi keys, password hashes)
 firmware/overlay.tar.gz
 firmware/overlay_extracted/
 firmware/persistent_p64.img
@@ -13,8 +8,6 @@ firmware/mitm-*.xml
 firmware/tr069-capture-*.xml
 firmware/fw-session-*.xml
 firmware/reroot-*.xml
-firmware/fw-mitm.log
-firmware/reroot-acs.log
 firmware/live-dump/
 firmware/rootfs-extracted/
 
@@ -22,12 +15,8 @@ firmware/rootfs-extracted/
 firmware/*.gsdf
 firmware/*.enc.sec.sig.bin
 
-# Node
-node_modules/
-
-# Logs and state
+# Logs
 *.log
-xsession_state.json
 
 # OS
 .DS_Store
